@@ -1,0 +1,41 @@
+[
+  {
+    "id": "loc-sol-madrid",
+    "name": "Puerta del Sol",
+    "lat": 40.416947,
+    "lng": -3.703528,
+    "zoom": 16,
+    "address": "Puerta del Sol, Centro, 28013 Madrid, España",
+    "notes": "Kilómetro cero · Punto de partida",
+    "category": "ruta",
+    "selectedForRoute": true,
+    "createdAt": "2026-01-10T09:00:00.000Z",
+    "updatedAt": "2026-01-10T09:00:00.000Z"
+  },
+  {
+    "id": "loc-plaza-mayor",
+    "name": "Plaza Mayor",
+    "lat": 40.415363,
+    "lng": -3.707398,
+    "zoom": 16,
+    "address": "Plaza Mayor, Centro, 28012 Madrid, España",
+    "notes": "Parada intermedia verificada en WGS84",
+    "category": "turismo",
+    "selectedForRoute": true,
+    "createdAt": "2026-01-10T09:05:00.000Z",
+    "updatedAt": "2026-01-10T09:05:00.000Z"
+  },
+  {
+    "id": "loc-retiro-madrid",
+    "name": "Puerta de Alcalá · El Retiro",
+    "lat": 40.419991,
+    "lng": -3.688737,
+    "zoom": 16,
+    "address": "Plaza de la Independencia, 28001 Madrid, España",
+    "notes": "Destino final conectado a Google Maps",
+    "category": "ruta",
+    "selectedForRoute": true,
+    "createdAt": "2026-01-10T09:10:00.000Z",
+    "updatedAt": "2026-01-10T09:10:00.000Z"
+  }
+]

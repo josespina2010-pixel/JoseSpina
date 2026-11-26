@@ -1,0 +1,6 @@
+{
+  "name": "GeoEnlace — OpenStreetMap a Google Maps",
+  "description": "Servicio web cartográfico con OpenStreetMap para guardar ubicaciones y transferir coordenadas exactas WGS84 hacia Google Maps.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
